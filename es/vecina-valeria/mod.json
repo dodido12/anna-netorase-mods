@@ -1,0 +1,11 @@
+{
+  "id": "vecina.valeria",
+  "name": "La vecina Valeria",
+  "version": "1.1.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Valeria se mudó al piso de al lado. Sale a correr al parque por las tardes, conversa, coquetea un poco y escucha más de lo que debería a través de la pared.",
+  "depends": [],
+  "priority": 120
+}

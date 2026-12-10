@@ -1,0 +1,55 @@
+{
+  "valeria": [
+    {
+      "if": {
+        "notFlag": "valeriaMet"
+      },
+      "dialog": "valeriaIntro",
+      "desc": "A woman stretching by the bench. She looks familiar."
+    },
+    {
+      "if": {
+        "flag": "annaCaughtValeria",
+        "notFlag": "annaValeriaTalk"
+      },
+      "dialog": "valeriaAfterCaught",
+      "desc": "Valeria won't meet your eyes. For the first time."
+    },
+    {
+      "if": {
+        "flag": "valeriaForbidden"
+      },
+      "dialog": "valeriaAfterNo",
+      "desc": "Valeria waves from a distance. She doesn't come as close anymore."
+    },
+    {
+      "if": {
+        "flag": "valeriaAllowed"
+      },
+      "dialog": "valeriaAfterYes",
+      "desc": "Valeria smiles at you like you share a secret. You do."
+    },
+    {
+      "if": {
+        "flag": [
+          "valeriaNumber",
+          "dateDone"
+        ],
+        "notFlag": "valeriaWall"
+      },
+      "dialog": "valeriaWall",
+      "desc": "She looks at you with a smile you don't like one bit."
+    },
+    {
+      "if": {
+        "flag": "valeriaNumber"
+      },
+      "dialog": "valeriaFriend",
+      "desc": "Valeria waves before you even reach her."
+    },
+    {
+      "dialog": "valeriaChat",
+      "desc": "Valeria takes out an earbud when she sees you."
+    }
+  ]
+}

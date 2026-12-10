@@ -1,0 +1,15 @@
+{
+  "valeriaFirstText": {
+    "when": { "event": "dialog:end", "dialog": "valeriaRun" },
+    "if": { "flag": "valeriaNumber" },
+    "once": true,
+    "delay": { "days": 1, "slot": "evening" },
+    "do": ["chat valeriaHola open"]
+  },
+  "valeriaMoveIn": {
+    "when": { "event": "day:new" },
+    "if": { "day": ">=3", "notFlag": "valeriaMet" },
+    "once": true,
+    "do": ["notify Hay cajas de mudanza en el pasillo. Alguien se cambió al piso de al lado."]
+  }
+}

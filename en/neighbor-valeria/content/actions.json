@@ -1,0 +1,45 @@
+{
+  "valeriaRun": {
+    "name": "Run with Valeria",
+    "desc": "A lap of the park at her pace. Tiring, but she talks.",
+    "cost": 1,
+    "energy": 15,
+    "available": {
+      "with": "valeria",
+      "flag": "valeriaMet",
+      "slot": [
+        "afternoon",
+        "evening"
+      ]
+    },
+    "dialog": "valeriaRun"
+  },
+  "valeriaHome": {
+    "name": "Walk Valeria home",
+    "desc": "She suggested it with a look. Her flat is right next to yours.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "valeria",
+      "flag": [
+        "valeriaWall",
+        "valeriaNumber"
+      ],
+      "notFlag": "annaCaughtValeria",
+      "slot": "evening"
+    },
+    "dialog": "valeriaNight"
+  },
+  "valeriaAgain": {
+    "name": "Spend the night with Valeria",
+    "desc": "{anna} knows. And she said yes.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "valeria",
+      "flag": "valeriaAllowed",
+      "slot": "evening"
+    },
+    "dialog": "valeriaAgain"
+  }
+}

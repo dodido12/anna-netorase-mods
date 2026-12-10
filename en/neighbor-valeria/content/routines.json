@@ -1,0 +1,27 @@
+{
+  "valeria": {
+    "default": {
+      "daily": true,
+      "slots": {
+        "early": {
+          "at": "away"
+        },
+        "morning": {
+          "at": "away"
+        },
+        "noon": {
+          "at": "away"
+        },
+        "afternoon": {
+          "at": "town.park"
+        },
+        "evening": {
+          "at": "town.park"
+        },
+        "night": {
+          "at": "away"
+        }
+      }
+    }
+  }
+}

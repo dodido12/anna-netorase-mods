@@ -1,0 +1,45 @@
+{
+  "valeriaRun": {
+    "name": "Correr con Valeria",
+    "desc": "Una vuelta al parque a su ritmo. Cansa, pero conversa.",
+    "cost": 1,
+    "energy": 15,
+    "available": {
+      "with": "valeria",
+      "flag": "valeriaMet",
+      "slot": [
+        "afternoon",
+        "evening"
+      ]
+    },
+    "dialog": "valeriaRun"
+  },
+  "valeriaHome": {
+    "name": "Acompañar a Valeria a su piso",
+    "desc": "Ella te lo propuso con la mirada. Su piso está justo al lado del tuyo.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "valeria",
+      "flag": [
+        "valeriaWall",
+        "valeriaNumber"
+      ],
+      "notFlag": "annaCaughtValeria",
+      "slot": "evening"
+    },
+    "dialog": "valeriaNight"
+  },
+  "valeriaAgain": {
+    "name": "Pasar la noche con Valeria",
+    "desc": "{anna} lo sabe. Y dijo que sí.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "valeria",
+      "flag": "valeriaAllowed",
+      "slot": "evening"
+    },
+    "dialog": "valeriaAgain"
+  }
+}

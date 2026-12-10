@@ -1,0 +1,590 @@
+{
+  "valeriaIntro": {
+    "with": "valeria",
+    "script": [
+      "valeria: Hey… don't you live in the flat next to mine? {voice:fHey}",
+      {
+        "choose": [
+          [
+            "I think so. Are you the new neighbour?",
+            "valeria: Valeria. I moved in a few weeks ago. There are still boxes everywhere."
+          ],
+          [
+            "Do we know each other?",
+            "valeria: Sort of. We passed on the stairs. You had grocery bags and a sleepy face. {voice:fLaugh}"
+          ]
+        ]
+      },
+      "valeria: You're {name}, right? And the pretty girl with the black hair is {anna}.",
+      "valeria: The walls in that building are paper-thin, just so you know. You hear everything.",
+      {
+        "choose": [
+          [
+            {
+              "text": "Everything… everything?",
+              "set": {
+                "valeriaTease": "+1"
+              }
+            },
+            "valeria: Relax. So far just the TV and the coffee machine. So far. {voice:fHmm}"
+          ],
+          [
+            "Sorry if we're loud.",
+            "valeria: Don't apologise. When you live alone, a bit of life on the other side of the wall is nice."
+          ]
+        ]
+      },
+      "valeria: I run here most afternoons. If you ever feel up to it, come along.",
+      {
+        "set": "valeriaMet"
+      },
+      "valeria: See you, neighbour. {voice:fHey}"
+    ]
+  },
+  "valeriaChat": {
+    "with": "valeria",
+    "script": [
+      "valeria: Neighbour! {voice:fHey}",
+      {
+        "if": {
+          "slot": "afternoon"
+        },
+        "then": [
+          "valeria: Perfect timing. I was about to start my second lap."
+        ]
+      },
+      {
+        "if": {
+          "slot": "evening"
+        },
+        "then": [
+          "valeria: It's almost dark. My favourite time to run: fewer people, more air."
+        ]
+      },
+      {
+        "choose": [
+          [
+            "How's the move going?",
+            "valeria: Half the boxes are unpacked. The other half became furniture. It's a system. {voice:fLaugh}"
+          ],
+          [
+            "Do you always run alone?",
+            "valeria: Mostly. It's not that I don't like company… nobody can keep up with me. {voice:fComeOn}"
+          ],
+          [
+            {
+              "text": "Can you really hear everything through the wall?",
+              "set": {
+                "valeriaTease": "+1"
+              }
+            },
+            "valeria: Why? Worried about something in particular? {voice:fHmm}",
+            {
+              "choose": [
+                [
+                  "No, nothing. Just curious.",
+                  "valeria: Uh-huh. Curious. {anna} makes that exact face when I say hi in the hallway."
+                ],
+                [
+                  "A little, honestly.",
+                  "valeria: Cute. Don't worry: I'm a vault. A vault with very good ears."
+                ]
+              ]
+            }
+          ],
+          [
+            "I have to go.",
+            "valeria: Go on. Say hi to {anna} for me.",
+            {
+              "end": true
+            }
+          ]
+        ]
+      },
+      "valeria: If you want to run, you know where to find me."
+    ]
+  },
+  "valeriaRun": {
+    "with": "valeria",
+    "script": [
+      {
+        "if": {
+          "notFlag": "valeriaRun1"
+        },
+        "then": [
+          "You run a full lap. She's out in front, effortless. You, not so much.",
+          "valeria: You okay? You're the colour of a tomato. {voice:fLaugh}",
+          {
+            "choose": [
+              [
+                "Perfect. Just warming up.",
+                "valeria: Sure. Warming up. I believe you."
+              ],
+              [
+                "I need a minute.",
+                "valeria: Take two. I'll wait on the bench."
+              ]
+            ]
+          },
+          {
+            "set": "valeriaRun1"
+          },
+          "valeria: Not bad for a first time. Do it again and maybe you'll keep up.",
+          {
+            "end": true
+          }
+        ]
+      },
+      {
+        "if": {
+          "flag": "valeriaRun1",
+          "notFlag": "valeriaRun2"
+        },
+        "then": [
+          "This time you last a bit longer. She slows down so you don't fall behind.",
+          "valeria: Can I ask you something without you getting mad? Are you and {anna} okay?",
+          {
+            "choose": [
+              [
+                "Yeah, great. Why?",
+                "valeria: No reason. It's just that sometimes I hear strange things. Not bad. Strange. {voice:fHmm}"
+              ],
+              [
+                "It's complicated.",
+                "valeria: Complicated is usually the interesting part. I won't ask more. Today."
+              ]
+            ]
+          },
+          {
+            "set": "valeriaRun2"
+          },
+          "valeria: I like you, {name}. You're more fun than you look from the hallway.",
+          {
+            "end": true
+          }
+        ]
+      },
+      {
+        "if": {
+          "flag": "valeriaRun2",
+          "notFlag": "valeriaNumber"
+        },
+        "then": [
+          "You finish the lap side by side for the first time. She laughs when you collapse on the grass.",
+          "valeria: Look at you. You almost kept up.",
+          "valeria: Give me your phone. I'll put my number in, so you can text me when you want to run.",
+          {
+            "choose": [
+              [
+                "Sure, here.",
+                "valeria: Done. And don't send me memes at three in the morning. Or do. {voice:fLaugh}"
+              ],
+              [
+                "You don't mind?",
+                "valeria: If I minded, I wouldn't be asking, neighbour."
+              ]
+            ]
+          },
+          {
+            "set": "valeriaNumber"
+          },
+          "valeria: I'll text you.",
+          {
+            "end": true
+          }
+        ]
+      },
+      {
+        "if": {
+          "flag": "valeriaNumber"
+        },
+        "then": [
+          "Another lap of the park with Valeria. You know her pace now, and she knows yours.",
+          {
+            "choose": [
+              [
+                "How was your week?",
+                "valeria: Long. But running fixes it. The company helps too."
+              ],
+              [
+                "I'm beating you today.",
+                "valeria: You said that last time. And the time before. {voice:fComeOn}"
+              ],
+              [
+                {
+                  "text": "Still hearing things through the wall?",
+                  "if": {
+                    "flag": "dateDone"
+                  }
+                },
+                "valeria: Every week. I know the schedule by now. And the names. {voice:fHmm}"
+              ]
+            ]
+          },
+          "valeria: Same time tomorrow, if you're up for it."
+        ]
+      }
+    ]
+  },
+  "valeriaFriend": {
+    "with": "valeria",
+    "script": [
+      "valeria: {name}! I was just thinking about you. Well, about how much I'm going to make you suffer next lap. {voice:fHey}",
+      {
+        "choose": [
+          [
+            "How are you?",
+            "valeria: Good. Tired, hungry, wishing someone would buy me a coffee. Hint. {voice:fLaugh}"
+          ],
+          [
+            "Want to meet {anna}?",
+            "valeria: I know her from the hallway. I like her. Though I think she suspects I like you too."
+          ],
+          [
+            {
+              "text": "Thanks for being so discreet.",
+              "if": {
+                "flag": "dateDone"
+              }
+            },
+            "valeria: What happens in that flat stays in that flat. And in my wall. {voice:fHmm}"
+          ],
+          [
+            "See you.",
+            "valeria: Bye, neighbour.",
+            {
+              "end": true
+            }
+          ]
+        ]
+      },
+      "valeria: Shall we run?"
+    ]
+  },
+  "valeriaWall": {
+    "with": "valeria",
+    "script": [
+      "valeria: Hey, neighbour. We need to talk about the other night. {voice:fHmm}",
+      "valeria: I don't know who the guy was who came into your flat, but it wasn't you in that bedroom. That much I'm sure of.",
+      {
+        "choose": [
+          [
+            "It's not what it looks like.",
+            "valeria: No? Because it sounded like {anna} was having an amazing time. And you, in the next room, very quiet."
+          ],
+          [
+            "It's something we both agreed on.",
+            "valeria: Oh. So it's on purpose. That changes everything. And makes it much more interesting. {voice:fOh}"
+          ]
+        ]
+      },
+      "valeria: Relax. I'm not judging, and I won't tell anyone.",
+      "valeria: But you should know one thing: my bed is right on the other side of that wall. So in a way, there are already three of us listening. {voice:fLaugh}",
+      {
+        "choose": [
+          [
+            "How embarrassing.",
+            "valeria: Don't be embarrassed. I don't mind. Not at all."
+          ],
+          [
+            "And do you like what you hear?",
+            "valeria: Let's just say I don't need music to fall asleep anymore. {voice:fComeOn}"
+          ]
+        ]
+      },
+      {
+        "set": "valeriaWall"
+      },
+      "valeria: See you at the park. And say hi to {anna}. Tell her she has great lungs."
+    ]
+  },
+  "valeriaNight": {
+    "with": "valeria",
+    "script": [
+      "valeria: It's almost dark. Walk me home, neighbour? We're going the same way anyway. {voice:fHmm}",
+      {
+        "choose": [
+          [
+            "Let's go.",
+            "valeria: That's what I like to hear."
+          ],
+          [
+            "Another day.",
+            "valeria: Suit yourself. The offer doesn't expire. {voice:fComeOn}",
+            {
+              "end": true
+            }
+          ]
+        ]
+      },
+      "You climb the stairs together. In the hallway, the door to your flat is closed. Hers isn't.",
+      "valeria: Come in. Ignore the boxes.",
+      "valeria: You know the worst thing about these walls? I've spent weeks hearing everyone have a good time except me.",
+      {
+        "choose": [
+          [
+            "Valeria…",
+            "valeria: Shh. Don't say anything you'll feel guilty about later."
+          ],
+          [
+            "Are you flirting with me?",
+            "valeria: For about three weeks, {name}. You're slow even at this. {voice:fLaugh}"
+          ]
+        ]
+      },
+      "She steps closer. She smells of shampoo and the park. She kisses you before you can think of an answer.",
+      {
+        "choose": [
+          [
+            "You kiss her back.",
+            "She smiles against your mouth and leads you by the hand to the bedroom."
+          ],
+          [
+            {
+              "text": "This is wrong… but you don't stop.",
+              "set": {
+                "valeriaGuilt": "+1"
+              }
+            },
+            "She doesn't give you time to change your mind. The bedroom door closes behind you."
+          ]
+        ]
+      },
+      "What happens next, the wall tells better than anyone. And this time, someone on the other side is listening.",
+      "A while later. Valeria's bed. Her quiet laugh against your shoulder.",
+      "valeria: Well. That wasn't in my plans when I moved in. {voice:fLaugh}",
+      "Knocking at the door. Loud. A voice you know far too well.",
+      "anna(annoyed): {name}. I know you're in there. The walls are paper-thin, remember?",
+      "valeria: Oh, no.",
+      "The door wasn't locked. {anna} stands in the bedroom doorway, arms crossed, looking at the two of you.",
+      {
+        "if": {
+          "flag": "dateDone"
+        },
+        "then": [
+          "anna(surprised): Wow. So now you're the one on the other side of the wall. {voice:annaOh}",
+          "anna(thinking): You know what's weird? I heard you, and I didn't know whether to get angry or keep listening."
+        ]
+      },
+      {
+        "if": {
+          "notFlag": "dateDone"
+        },
+        "then": [
+          "anna(annoyed): I can't believe it. With the neighbour. With the neighbour, {name}.",
+          "anna(thinking): I heard you from our bed. I thought it was her TV. Until I heard your voice."
+        ]
+      },
+      {
+        "choose": [
+          [
+            {
+              "text": "I'm sorry. It was a mistake.",
+              "set": "valeriaCaughtSorry"
+            },
+            "anna(annoyed): A mistake is forgetting your keys. This is something else. Get dressed. We'll talk at home."
+          ],
+          [
+            {
+              "text": "Now you know how it feels.",
+              "if": {
+                "flag": "dateDone"
+              },
+              "set": "valeriaCaughtTurn"
+            },
+            "anna(surprised): …Touché. I hate that you're right. Get dressed. We'll talk at home. {voice:annaReally}"
+          ],
+          [
+            {
+              "text": "I won't deny it. It happened.",
+              "set": "valeriaCaughtHonest"
+            },
+            "anna(thinking): At least you're not lying to me. Get dressed. We'll talk at home."
+          ]
+        ]
+      },
+      "valeria: {anna}, I…",
+      "anna(annoyed): Not you, Valeria. I'll talk to you another day.",
+      {
+        "set": "annaCaughtValeria"
+      },
+      "{anna} leaves. The door of her flat, of yours, slams. On the other side of the wall, the silence is worse than any noise."
+    ]
+  },
+  "annaAboutValeria": {
+    "with": "anna",
+    "script": [
+      "anna(thinking): Sit down. We need to talk about the neighbour.",
+      {
+        "if": {
+          "flag": "valeriaCaughtSorry"
+        },
+        "then": [
+          "anna(annoyed): You said sorry. Good. But I want to understand why."
+        ]
+      },
+      {
+        "if": {
+          "flag": "valeriaCaughtTurn"
+        },
+        "then": [
+          "anna(thinking): What you said last night… it hurt because it's true. I do this to you every week."
+        ]
+      },
+      {
+        "if": {
+          "flag": "valeriaCaughtHonest"
+        },
+        "then": [
+          "anna(thinking): At least you were honest. That counts. A little."
+        ]
+      },
+      {
+        "if": {
+          "flag": "dateDone"
+        },
+        "then": [
+          "anna(thinking): The weird part is I can't be completely angry. Not after everything we've done with him.",
+          "anna(winking): And the weirdest part is that part of me… couldn't stop listening."
+        ]
+      },
+      {
+        "if": {
+          "notFlag": "dateDone"
+        },
+        "then": [
+          "anna(annoyed): I never thought I'd be the one on the other side of the wall."
+        ]
+      },
+      "anna(thinking): So tell me. What is Valeria to you?",
+      {
+        "choose": [
+          [
+            {
+              "text": "Nothing. It won't happen again.",
+              "set": "valeriaForbidden"
+            },
+            "anna(thinking): Good. Because I don't want to hear you through that wall again. Say hi to her in the hallway and that's it. {voice:annaHonestly}"
+          ],
+          [
+            {
+              "text": "I want you to let me see her.",
+              "if": {
+                "flag": "dateDone"
+              }
+            },
+            "anna(surprised): You're asking me for permission? Me? {voice:annaOh}",
+            {
+              "choose": [
+                [
+                  {
+                    "text": "The same way I give it to you.",
+                    "set": "valeriaAllowed"
+                  },
+                  "anna(winking): …Fine. That's fair. But with one rule: I hear about everything. And maybe I listen. {voice:annaComeOn}"
+                ],
+                [
+                  {
+                    "text": "Forget it. You're right.",
+                    "set": "valeriaForbidden"
+                  },
+                  "anna(thinking): Better that way. For now."
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "text": "It was a one-time thing.",
+              "set": "valeriaForbidden"
+            },
+            "anna(annoyed): Then keep it one time."
+          ]
+        ]
+      },
+      {
+        "set": "annaValeriaTalk"
+      },
+      "anna(thinking): Come here. I'm still angry. But you're still mine."
+    ]
+  },
+  "valeriaAfterCaught": {
+    "with": "valeria",
+    "script": [
+      "valeria: Hi. Um… how's {anna}? Does she hate me?",
+      {
+        "choose": [
+          [
+            "We haven't talked yet.",
+            "valeria: Talk to her. Her first, then me. I've done enough damage."
+          ],
+          [
+            "I don't know.",
+            "valeria: I wouldn't know what to think either. Go home, {name}."
+          ]
+        ]
+      }
+    ]
+  },
+  "valeriaAfterNo": {
+    "with": "valeria",
+    "script": [
+      "valeria: Hi, neighbour. Relax, I got the message: just hellos in the hallway. {voice:fHey}",
+      {
+        "choose": [
+          [
+            "Sorry.",
+            "valeria: Don't apologise. {anna}'s right. It was still nice."
+          ],
+          [
+            "Still running together?",
+            "valeria: Running, yes. The rest, no. I'm done sticking my nose where it doesn't belong."
+          ]
+        ]
+      },
+      "valeria: Oh, and now I'm the one listening to the wall again. Ironic, right?"
+    ]
+  },
+  "valeriaAfterYes": {
+    "with": "valeria",
+    "script": [
+      "valeria: {anna} told me. She said yes. I still can't believe it. {voice:fOh}",
+      {
+        "choose": [
+          [
+            "Me neither.",
+            "valeria: That woman is something else. I like her more every day."
+          ],
+          [
+            "Tonight?",
+            "valeria: You know where I live. So does she. {voice:fComeOn}"
+          ]
+        ]
+      }
+    ]
+  },
+  "valeriaAgain": {
+    "with": "valeria",
+    "script": [
+      "valeria: Coming? {anna} knows where you are. She texted me: \"give him back in one piece\". {voice:fLaugh}",
+      {
+        "choose": [
+          [
+            "Let's go.",
+            "valeria: That's the spirit."
+          ],
+          [
+            "Not today.",
+            "valeria: Another day, then.",
+            {
+              "end": true
+            }
+          ]
+        ]
+      },
+      "Her flat, her boxes, her bedroom. No guilt this time, and nobody knocking at the door.",
+      "On the other side of the wall, {anna} is awake. You know because the TV is off.",
+      "valeria: Tell her you were good. And next time she can knock on the wall if she wants to applaud. {voice:fLaugh}"
+    ]
+  }
+}

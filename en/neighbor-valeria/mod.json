@@ -1,0 +1,11 @@
+{
+  "id": "neighbor.valeria",
+  "name": "Valeria the Neighbour",
+  "version": "1.1.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Valeria moved into the flat next door. She runs in the park in the afternoons, chats, flirts a little, and hears more than she should through the wall.",
+  "depends": [],
+  "priority": 120
+}

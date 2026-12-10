@@ -1,0 +1,55 @@
+{
+  "valeria": [
+    {
+      "if": {
+        "notFlag": "valeriaMet"
+      },
+      "dialog": "valeriaIntro",
+      "desc": "Una mujer estirando junto a la banca. Te suena de algún lado."
+    },
+    {
+      "if": {
+        "flag": "annaCaughtValeria",
+        "notFlag": "annaValeriaTalk"
+      },
+      "dialog": "valeriaAfterCaught",
+      "desc": "Valeria no te mira a los ojos. Por primera vez."
+    },
+    {
+      "if": {
+        "flag": "valeriaForbidden"
+      },
+      "dialog": "valeriaAfterNo",
+      "desc": "Valeria te saluda desde lejos. Ya no se acerca tanto."
+    },
+    {
+      "if": {
+        "flag": "valeriaAllowed"
+      },
+      "dialog": "valeriaAfterYes",
+      "desc": "Valeria te sonríe como si compartieran un secreto. Lo comparten."
+    },
+    {
+      "if": {
+        "flag": [
+          "valeriaNumber",
+          "dateDone"
+        ],
+        "notFlag": "valeriaWall"
+      },
+      "dialog": "valeriaWall",
+      "desc": "Te mira con una sonrisa que no te gusta nada."
+    },
+    {
+      "if": {
+        "flag": "valeriaNumber"
+      },
+      "dialog": "valeriaFriend",
+      "desc": "Valeria te saluda con la mano antes de que llegues."
+    },
+    {
+      "dialog": "valeriaChat",
+      "desc": "Valeria se saca un audífono cuando te ve."
+    }
+  ]
+}

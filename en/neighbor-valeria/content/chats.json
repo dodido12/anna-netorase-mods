@@ -1,0 +1,28 @@
+{
+  "valeriaHola": {
+    "thread": "valeria",
+    "script": [
+      "Hey, neighbour. It's Valeria. Save me under a decent name, not \"the one next door\". 😏",
+      {
+        "text": "Ran alone today and it was so boring. I'm blaming you.",
+        "pause": 1500
+      },
+      {
+        "choose": [
+          [
+            "I'll come with you tomorrow.",
+            "Deal. And don't be late, or I'm leaving you behind. 🏃‍♀️"
+          ],
+          [
+            "Already saved you as \"the one next door\".",
+            "Very funny. Now you're running double. 😤"
+          ]
+        ]
+      },
+      {
+        "text": "By the way: last night I could hear your TV from my bed. Turn it down a bit. Or don't. 😇",
+        "pause": 2000
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "valeria": {
+    "name": "Valeria",
+    "desc": "Your new neighbour from the flat next door. She runs in the park in the afternoons. The walls are thin, and she knows it.",
+    "start": "away",
+    "known": false,
+    "image": "img/characters/mocks/female_placeholder_2.png"
+  }
+}

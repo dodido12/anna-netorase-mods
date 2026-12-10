@@ -1,0 +1,9 @@
+{
+  "valeria": {
+    "name": "Valeria",
+    "desc": "Tu vecina nueva del piso de al lado. Sale a correr al parque por las tardes. Las paredes son delgadas, y ella lo sabe.",
+    "start": "away",
+    "known": false,
+    "image": "img/characters/mocks/female_placeholder_2.png"
+  }
+}

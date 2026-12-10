@@ -1,0 +1,9 @@
+[
+  {
+    "op": "prependTalk",
+    "character": "anna",
+    "rules": [
+      { "if": { "flag": "annaCaughtValeria", "notFlag": "annaValeriaTalk" }, "dialog": "annaAboutValeria", "desc": "{anna} te está esperando. No se ve contenta." }
+    ]
+  }
+]

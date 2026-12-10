@@ -1,0 +1,32 @@
+{
+  "valeriaFirstText": {
+    "when": {
+      "event": "dialog:end",
+      "dialog": "valeriaRun"
+    },
+    "if": {
+      "flag": "valeriaNumber"
+    },
+    "once": true,
+    "delay": {
+      "days": 1,
+      "slot": "evening"
+    },
+    "do": [
+      "chat valeriaHola open"
+    ]
+  },
+  "valeriaMoveIn": {
+    "when": {
+      "event": "day:new"
+    },
+    "if": {
+      "day": ">=3",
+      "notFlag": "valeriaMet"
+    },
+    "once": true,
+    "do": [
+      "notify There are moving boxes in the hallway. Someone moved into the flat next door."
+    ]
+  }
+}
