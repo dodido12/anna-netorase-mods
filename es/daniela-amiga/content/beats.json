@@ -1,0 +1,50 @@
+{
+  "danielaPrimerAviso": {
+    "when": {
+      "event": "day:new"
+    },
+    "if": {
+      "day": ">=4",
+      "notFlag": "danielaAvisada"
+    },
+    "once": true,
+    "do": [
+      "flag danielaAvisada",
+      "chat danielaAviso open"
+    ]
+  },
+  "danielaPrimerMensaje": {
+    "when": {
+      "event": "dialog:end",
+      "dialog": "danielaVisita"
+    },
+    "if": {
+      "flag": "danielaVisita1"
+    },
+    "once": true,
+    "delay": {
+      "days": 1,
+      "slot": "evening"
+    },
+    "do": [
+      "chat danielaHola open"
+    ]
+  },
+  "danielaMensajeNoche": {
+    "when": {
+      "event": "dialog:end",
+      "dialog": "danielaNoche"
+    },
+    "if": {
+      "flag": "danielaNocheHecha"
+    },
+    "once": true,
+    "delay": {
+      "days": 1,
+      "slot": "morning"
+    },
+    "do": [
+      "chat danielaDespues open"
+    ]
+  }
+}

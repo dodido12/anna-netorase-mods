@@ -1,0 +1,31 @@
+{
+  "invitarDaniela": {
+    "name": "Invitar a Daniela",
+    "desc": "La amiga de {anna} del trabajo. Cena, vino y conversación.",
+    "cost": 2,
+    "energy": 5,
+    "available": {
+      "with": "anna",
+      "flag": "danielaAvisada",
+      "notFlag": "danielaNoche_unused",
+      "slot": [
+        "afternoon",
+        "evening"
+      ]
+    },
+    "dialog": "danielaVisita"
+  },
+  "nocheDaniela": {
+    "name": "La noche de Daniela",
+    "desc": "{anna} lo propuso. Daniela dijo que sí. Ahora te toca a ti.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "anna",
+      "flag": "danielaSi",
+      "slot": "evening",
+      "notFlag": "danielaNo"
+    },
+    "dialog": "danielaNoche"
+  }
+}

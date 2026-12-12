@@ -1,0 +1,9 @@
+{
+  "daniela": {
+    "name": "Daniela",
+    "desc": "La mejor amiga de Anna en el trabajo. Risa fuerte, cero filtro y una copa de vino siempre en la mano.",
+    "start": "away",
+    "known": false,
+    "image": "img/characters/mocks/female_placeholder_1.png"
+  }
+}

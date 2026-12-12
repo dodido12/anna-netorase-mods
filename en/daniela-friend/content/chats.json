@@ -1,0 +1,68 @@
+{
+  "danielaAviso": {
+    "thread": "anna",
+    "script": [
+      "Hey, remember Daniela? My friend from work, the one with the loud laugh. 😅",
+      {
+        "text": "She wants to meet you. I told her I'd invite her to dinner some day.",
+        "pause": 1500
+      },
+      {
+        "choose": [
+          [
+            "Sure, invite her.",
+            "Perfect. Tell me when and I'll text her. ❤️"
+          ],
+          [
+            "What have you told her about me?",
+            "Only good things. Mostly. 😇"
+          ]
+        ]
+      }
+    ]
+  },
+  "danielaHola": {
+    "thread": "daniela",
+    "script": [
+      "Hi, it's Daniela. Anna gave me your number. Hope you don't mind. 🙈",
+      {
+        "text": "Thanks for dinner. You cook better than Anna says.",
+        "pause": 1500
+      },
+      {
+        "choose": [
+          [
+            "Thanks for coming.",
+            "Anytime. And next time I'm bringing the wine. 🍷"
+          ],
+          [
+            "Anna says I'm a bad cook?",
+            "She says you \"cook with love\". Which is the polite way of saying it. 😂"
+          ]
+        ]
+      }
+    ]
+  },
+  "danielaDespues": {
+    "thread": "daniela",
+    "script": [
+      "Are you okay? I still can't believe it. 🙈",
+      {
+        "text": "Anna texted me this morning. She said she was happy. I needed to know you are too.",
+        "pause": 1800
+      },
+      {
+        "choose": [
+          [
+            "I'm really good.",
+            "Good. Me too. And thanks for taking such good care of me last night. ❤️"
+          ],
+          [
+            "It was weird, but nice.",
+            "Weird and nice. Honestly, that's how I'd describe you two. 😊"
+          ]
+        ]
+      }
+    ]
+  }
+}

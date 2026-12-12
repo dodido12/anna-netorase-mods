@@ -1,0 +1,11 @@
+{
+  "id": "friend.daniela",
+  "name": "Daniela, Anna's Friend",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Daniela, Anna's best friend from work, starts coming over to the flat. Dinners, wine, truth or dare… and a proposal from Anna that changes everything. All with the consent of all three.",
+  "depends": [],
+  "priority": 121
+}

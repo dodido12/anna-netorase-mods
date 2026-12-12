@@ -1,0 +1,27 @@
+[
+  {
+    "op": "prependTalk",
+    "character": "anna",
+    "rules": [
+      {
+        "if": {
+          "flag": [
+            "danielaVisita2",
+            "danielaBeso"
+          ],
+          "notFlag": "danielaPropuestaVista"
+        },
+        "dialog": "annaPropuestaDaniela",
+        "desc": "{anna} wants to talk to you about something. She's nervous, but smiling."
+      },
+      {
+        "if": {
+          "flag": "danielaNocheHecha",
+          "notFlag": "annaDanielaHablado"
+        },
+        "dialog": "annaDespuesDaniela",
+        "desc": "{anna} looks at you with a huge smile."
+      }
+    ]
+  }
+]

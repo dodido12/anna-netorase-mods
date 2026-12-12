@@ -1,0 +1,373 @@
+{
+  "danielaVisita": {
+    "with": "anna",
+    "script": [
+      {
+        "if": {
+          "notFlag": "danielaVisita1"
+        },
+        "then": [
+          "anna(winking): I texted Daniela. She'll be here in an hour. Behave. {voice:annaComeOn}",
+          "Daniela arrives with a bottle of wine, a hug for {anna}, and a head-to-toe look for you.",
+          "daniela: So you're the famous {name}. Anna talks about you all day, did you know?",
+          {
+            "choose": [
+              [
+                "Good things, I hope.",
+                "daniela: Mostly. Sometimes she complains you leave mugs on the desk."
+              ],
+              [
+                "And what does she say?",
+                "daniela: That you're a sweetheart. And that you snore. Both with lots of love."
+              ]
+            ]
+          },
+          "Dinner runs long. Daniela tells office stories and {anna} laughs until she cries.",
+          "daniela: You two look really good together. Really… comfortable. I like it. {voice:fLaugh}",
+          {
+            "if": {
+              "flag": "dateDone"
+            },
+            "then": [
+              "daniela: By the way, {anna} told me a few things. About your… arrangement. Relax, I'm not judging. I think it's brave.",
+              {
+                "choose": [
+                  [
+                    "She told you?",
+                    "anna(blush): She's my best friend. I tell her everything. Well, almost everything."
+                  ],
+                  [
+                    "It's not as weird as it sounds.",
+                    "daniela: Oh, not at all. What's weird is people who don't talk about what they want."
+                  ]
+                ]
+              }
+            ]
+          },
+          "When Daniela leaves, {anna} closes the door and leans against it.",
+          {
+            "set": "danielaVisita1"
+          },
+          "anna(winking): She liked you. I told you. {voice:annaHonestly}",
+          {
+            "end": true
+          }
+        ]
+      },
+      {
+        "if": {
+          "notFlag": "danielaVisita2"
+        },
+        "then": [
+          "anna(laughing): Daniela's bringing another bottle. She says tonight we're playing truth or dare. You've been warned. {voice:annaLaugh}",
+          "Two glasses later, Daniela spins an empty bottle on the coffee table. It points at you.",
+          "daniela: Truth or dare, {name}?",
+          {
+            "choose": [
+              [
+                "Truth.",
+                "daniela: What was the first thing you thought about me?",
+                {
+                  "choose": [
+                    [
+                      "That you were really pretty.",
+                      "daniela: Aw. Anna, your boyfriend is flirting with me. {voice:fLaugh}"
+                    ],
+                    [
+                      "That you laugh really loud.",
+                      "daniela: That's true, and I regret nothing. {voice:fLaugh}"
+                    ]
+                  ]
+                }
+              ],
+              [
+                "Dare.",
+                "daniela: Kiss Anna like it's the first time.",
+                "You kiss {anna}. She laughs against your mouth. Daniela applauds."
+              ]
+            ]
+          },
+          "The bottle spins again. It points at {anna}.",
+          "anna(winking): Dare. Obviously.",
+          "daniela: I dare you to… kiss me. Just a little one. If you want. {voice:fHmm}",
+          "anna(surprised): With {name} watching? {voice:annaOh}",
+          "anna(winking): …Fine. But for the record, it's a dare.",
+          "{anna} leans in and kisses Daniela. It's not as little as promised.",
+          "daniela: Okay. Wow. Next. Next! {voice:fLaugh}",
+          "The bottle spins one last time. It's {anna}'s turn to dare Daniela.",
+          "anna(thinking): I dare you to kiss {name}. If he wants.",
+          "daniela: Does he want? {voice:fHmm}",
+          {
+            "choose": [
+              [
+                {
+                  "text": "If you're okay with it, Daniela, yes.",
+                  "set": "danielaBeso"
+                },
+                "Daniela looks at {anna}. {anna} nods. The kiss is short, shy, and leaves the three of you silent for a second.",
+                "daniela: …Okay. I think I need more wine."
+              ],
+              [
+                "I'll pass.",
+                "daniela: Respectable. Very gentlemanly. Anna, you got a good one. {voice:fLaugh}"
+              ]
+            ]
+          },
+          {
+            "set": "danielaVisita2"
+          },
+          "That night, Daniela leaves late, laughing on the stairs. {anna} stays looking at you in silence.",
+          {
+            "end": true
+          }
+        ]
+      },
+      "anna(winking): Daniela's coming to dinner again. She loves this flat. Or us. Both.",
+      "Another night of wine, laughter and a coffee table full of glasses.",
+      {
+        "choose": [
+          [
+            "You ask about her job.",
+            "daniela: My boss is a disaster. Luckily I have Anna next to me to complain to."
+          ],
+          [
+            "You ask if she's seeing anyone.",
+            "daniela: No one worth it. All the good ones are taken. {voice:fHmm}"
+          ],
+          [
+            {
+              "text": "You ask what she thinks about the other night.",
+              "if": {
+                "flag": "danielaSi"
+              }
+            },
+            "daniela: That I want it to happen again. If you two want. Always if you two want."
+          ]
+        ]
+      },
+      "daniela: Thanks for always inviting me. You two are my favourite place."
+    ]
+  },
+  "annaPropuestaDaniela": {
+    "with": "anna",
+    "script": [
+      "anna(thinking): Got a minute? I want to talk to you about Daniela. And something I've been thinking about. {voice:annaHonestly}",
+      {
+        "if": {
+          "flag": "dateDone"
+        },
+        "then": [
+          "anna(thinking): You've given me so much. You let me have my nights with him, no questions, no blame."
+        ]
+      },
+      {
+        "if": {
+          "notFlag": "dateDone"
+        },
+        "then": [
+          "anna(thinking): You always give me everything, and you never ask for anything for yourself."
+        ]
+      },
+      "anna(winking): Daniela confessed something. She likes you. A lot. Since the first dinner.",
+      "anna(thinking): And I… want to give you a night with her. If you want. And if she wants, which she already told me she does.",
+      {
+        "choose": [
+          [
+            {
+              "text": "Are you serious?"
+            },
+            "anna(winking): Very. I talked it over with her twice. I told her if you hesitate even a little, that's fine.",
+            {
+              "choose": [
+                [
+                  {
+                    "text": "Yes. I'd like that.",
+                    "set": "danielaSi"
+                  },
+                  "anna(laughing): I knew it. I'll text her to come whenever you want. {voice:annaLaugh}"
+                ],
+                [
+                  {
+                    "text": "I'd rather not.",
+                    "set": "danielaNo"
+                  },
+                  "anna(thinking): That's okay. Really. I'll tell her kindly. We're still all friends."
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "text": "I don't need that. I have you.",
+              "set": "danielaNo"
+            },
+            "anna(blush): You're such a dork. Fine. But the offer doesn't expire. {voice:annaHonestly}"
+          ]
+        ]
+      },
+      {
+        "set": "danielaPropuestaVista"
+      },
+      "anna(winking): Come here. Whatever happens, I love you the same."
+    ]
+  },
+  "danielaNoche": {
+    "with": "anna",
+    "script": [
+      {
+        "if": {
+          "notFlag": "danielaNocheHecha"
+        },
+        "then": [
+          "anna(thinking): Daniela's coming soon. Still sure? You can change your mind until the very last second. {voice:annaHonestly}",
+          {
+            "choose": [
+              [
+                "I'm sure.",
+                "anna(winking): Good. Then listen: tonight is yours."
+              ],
+              [
+                {
+                  "text": "Actually, no. Cancel it.",
+                  "set": "danielaNo"
+                },
+                "anna(thinking): Done. I'll text her now. Nobody's upset with anybody.",
+                {
+                  "end": true
+                }
+              ]
+            ]
+          },
+          "anna(thinking): One more thing. Do you want me to stay home, or would you rather I sleep at Mara's?",
+          {
+            "choose": [
+              [
+                {
+                  "text": "Stay. In the study.",
+                  "set": "danielaAnnaEstudio"
+                },
+                "anna(laughing): Me in the study, with the door closed, listening? I've earned that. {voice:annaLaugh}"
+              ],
+              [
+                {
+                  "text": "Go to Mara's. It's easier.",
+                  "set": "danielaAnnaFuera"
+                },
+                "anna(winking): Whatever you want. Tell me everything tomorrow."
+              ]
+            ]
+          },
+          "Daniela arrives quieter than ever. No wine this time.",
+          "daniela: Hi. I'm nervous. Are you nervous?",
+          {
+            "choose": [
+              [
+                "Very.",
+                "daniela: Thank God. I thought it was just me."
+              ],
+              [
+                "A little.",
+                "daniela: Liar. Your hands are shaking. Mine too."
+              ]
+            ]
+          },
+          {
+            "if": {
+              "flag": "danielaAnnaEstudio"
+            },
+            "then": [
+              "anna(winking): Okay. I'm off to the study. Door closed. Be bad. {voice:annaComeOn}",
+              "{anna} kisses Daniela on the cheek and you on the mouth. The study door closes."
+            ]
+          },
+          {
+            "if": {
+              "flag": "danielaAnnaFuera"
+            },
+            "then": [
+              "anna(winking): I'm off to Mara's. Take care. And text me that you're okay. {voice:annaHonestly}",
+              "The front door closes. For the first time, the flat is just the two of you."
+            ]
+          },
+          "daniela: Before anything. If at any point you want to stop, we stop. Same goes for me, okay?",
+          "You nod. She smiles, takes your hand and leads you to the bedroom.",
+          "The door closes. What happens next is between the two of you.",
+          "Much later, Daniela laughs softly with her head on your chest.",
+          "daniela: Well. That was… better than I imagined. And I imagined it quite a bit.",
+          {
+            "if": {
+              "flag": "danielaAnnaEstudio"
+            },
+            "then": [
+              "Three soft knocks on the study wall.",
+              "daniela: Was that Anna? Oh my God. She's applauding. {voice:fLaugh}"
+            ]
+          },
+          {
+            "set": "danielaNocheHecha"
+          },
+          "daniela: Thanks for taking such good care of me. Really.",
+          {
+            "end": true
+          }
+        ]
+      },
+      "anna(winking): Daniela's coming tonight. I know you were waiting for me to say it. {voice:annaComeOn}",
+      {
+        "choose": [
+          [
+            "Thanks, love.",
+            "anna(laughing): Don't thank me. Tell me tomorrow. {voice:annaLaugh}"
+          ],
+          [
+            "Are you sure you're okay with this?",
+            "anna(thinking): Better than okay. I love seeing you this happy. {voice:annaHonestly}"
+          ]
+        ]
+      },
+      "Daniela arrives with her usual laugh, no nerves now. She kisses you at the door like she lives here.",
+      "daniela: I missed you. Is that weird to say? I'm saying it anyway.",
+      "The bedroom door closes behind you. Another night that's just the two of you.",
+      "daniela: Say hi to Anna for me. And tell her she's the best friend in the world."
+    ]
+  },
+  "annaDespuesDaniela": {
+    "with": "anna",
+    "script": [
+      {
+        "if": {
+          "flag": "danielaAnnaEstudio"
+        },
+        "then": [
+          "anna(winking): So this is what it feels like on the other side of the wall. Now I get it. {voice:annaComeOn}"
+        ]
+      },
+      {
+        "if": {
+          "flag": "danielaAnnaFuera"
+        },
+        "then": [
+          "anna(winking): Mara kept asking me all night why I was smiling so much. I told her nothing. Well, almost nothing."
+        ]
+      },
+      "anna(thinking): How are you? I want the truth.",
+      {
+        "choose": [
+          [
+            "Happy. And really grateful.",
+            "anna(blush): Then it was worth it. That's what it was for. {voice:annaHonestly}"
+          ],
+          [
+            "A little guilty.",
+            "anna(thinking): You don't need to be. I suggested it, she wanted it, you wanted it. Nobody did anything wrong."
+          ]
+        ]
+      },
+      "anna(winking): If you want to do it again, just tell me. I'll text her.",
+      {
+        "set": "annaDanielaHablado"
+      },
+      "anna(laughing): Now come have breakfast. Daniela left you with no energy. {voice:annaLaugh}"
+    ]
+  }
+}

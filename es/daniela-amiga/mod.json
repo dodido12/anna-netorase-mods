@@ -1,0 +1,11 @@
+{
+  "id": "amiga.daniela",
+  "name": "Daniela, la amiga de Anna",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso. Cenas, vino, verdad o reto… y una propuesta de Anna que lo cambia todo. Todo con el consentimiento de los tres.",
+  "depends": [],
+  "priority": 121
+}

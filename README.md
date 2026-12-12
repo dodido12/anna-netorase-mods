@@ -25,6 +25,15 @@ Valeria se mudó al piso de al lado. Sale a correr al parque por las tardes, con
 
 Usa la silueta gris del juego como imagen (no trae arte propio).
 
+### Daniela, la amiga de Anna (`es/daniela-amiga`)
+
+Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso: cenas, vino, verdad o reto… y una propuesta de Anna que lo cambia todo. Todo con el consentimiento de los tres.
+
+- Desde el día 4 Anna te escribe para presentártela. Luego aparece **"Invitar a Daniela"** con Anna, de tarde o al atardecer.
+- Verdad o reto, la propuesta de Anna y **"La noche de Daniela"** (puedes cancelar hasta el último momento; Anna elige quedarse en el estudio o irse donde Mara).
+- **PC:** `dist/daniela-amiga-es-1.0.0.anmod` · **Android (URL):**
+  `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod`
+
 ### Traducción al español (`es/traduccion-espanol`)
 
 Pone **todo el juego original en inglés en español** (neutro/latino): diálogos, mensajes, escenas, historias, menús, botones, diario y la barra de arriba.
@@ -43,7 +52,7 @@ Pone **todo el juego original en inglés en español** (neutro/latino): diálogo
   (la app necesita permiso de internet).
 - Reinicia el juego para que el mod se active.
 
-⚠️ Instala **solo una** versión (español o inglés): usan los mismos datos de partida.
+⚠️ De cada mod, instala **solo una** versión (español o inglés): usan los mismos datos de partida.
 
 ---
 
@@ -66,6 +75,15 @@ Valeria moved into the flat next door. She runs in the park in the afternoons, c
 
 Uses the game's grey silhouette as her picture (no custom art).
 
+### Daniela, Anna's Friend (`en/daniela-friend`)
+
+Daniela, Anna's best friend from work, starts coming over: dinners, wine, truth or dare… and a proposal from Anna that changes everything. All with the consent of all three.
+
+- From day 4 Anna texts you to introduce her. Then **"Invite Daniela"** appears with Anna in the afternoon or evening.
+- Truth or dare, Anna's proposal and **"Daniela's night"** (you can cancel until the last moment; Anna can stay in the study or go to Mara's).
+- **PC:** `dist/daniela-friend-en-1.0.0.anmod` · **Android (URL):**
+  `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod`
+
 ### Spanish translation (`es/traduccion-espanol`)
 
 Translates **the whole original English game into Spanish**: dialogue, messages, scenes, storylines, menus, buttons, journal and status bar.
@@ -81,7 +99,7 @@ Translates **the whole original English game into Spanish**: dialogue, messages,
   (the app needs internet permission).
 - Restart the game to activate the mod.
 
-⚠️ Install **only one** version (Spanish or English): they share the same save data.
+⚠️ For each mod, install **only one** version (Spanish or English): they share the same save data.
 
 ---
 
@@ -90,6 +108,8 @@ Translates **the whole original English game into Spanish**: dialogue, messages,
 ```
 es/vecina-valeria/      código del mod en español / Spanish source
 es/traduccion-espanol/  traducción completa al español / full Spanish translation
+es/daniela-amiga/       Daniela (español)
+en/daniela-friend/      Daniela (English)
 en/neighbor-valeria/    English source
 dist/                   paquetes .anmod listos / ready-to-install packages
 ```

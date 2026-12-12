@@ -1,0 +1,68 @@
+{
+  "danielaAviso": {
+    "thread": "anna",
+    "script": [
+      "Oye, ¿te acuerdas de Daniela? Mi amiga del trabajo, la que se ríe fuerte. 😅",
+      {
+        "text": "Quiere conocerte. Le dije que la invitaría a cenar algún día.",
+        "pause": 1500
+      },
+      {
+        "choose": [
+          [
+            "Claro, invítala.",
+            "Perfecto. Avísame cuando quieras y le escribo. ❤️"
+          ],
+          [
+            "¿Qué le has contado de mí?",
+            "Solo cosas buenas. Casi todas. 😇"
+          ]
+        ]
+      }
+    ]
+  },
+  "danielaHola": {
+    "thread": "daniela",
+    "script": [
+      "Hola, soy Daniela. Anna me pasó tu número. Espero que no te moleste. 🙈",
+      {
+        "text": "Gracias por la cena. Cocinas mejor de lo que Anna dice.",
+        "pause": 1500
+      },
+      {
+        "choose": [
+          [
+            "Gracias por venir.",
+            "Cuando quieran. Y la próxima traigo yo el vino. 🍷"
+          ],
+          [
+            "¿Anna dice que cocino mal?",
+            "Dice que \"le pones cariño\". Que es la forma educada de decirlo. 😂"
+          ]
+        ]
+      }
+    ]
+  },
+  "danielaDespues": {
+    "thread": "daniela",
+    "script": [
+      "¿Estás bien? Yo todavía no me lo creo. 🙈",
+      {
+        "text": "Anna me escribió esta mañana. Me dijo que estaba feliz. Necesitaba saber que tú también.",
+        "pause": 1800
+      },
+      {
+        "choose": [
+          [
+            "Estoy muy bien.",
+            "Bien. Yo también. Y gracias por cuidarme tanto anoche. ❤️"
+          ],
+          [
+            "Fue raro, pero bonito.",
+            "Raro y bonito. Así describiría a ustedes dos, la verdad. 😊"
+          ]
+        ]
+      }
+    ]
+  }
+}
