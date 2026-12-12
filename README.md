@@ -25,6 +25,16 @@ Valeria se mudó al piso de al lado. Sale a correr al parque por las tardes, con
 
 Usa la silueta gris del juego como imagen (no trae arte propio).
 
+### Traducción al español (`es/traduccion-espanol`)
+
+Pone **todo el juego original en inglés en español** (neutro/latino): diálogos, mensajes, escenas, historias, menús, botones, diario y la barra de arriba.
+
+- Hecho para la **versión 1.4.2** del juego. Con otras versiones, los textos nuevos saldrían en inglés.
+- **PC:** descarga `dist/traduccion-espanol-1.4.2.anmod` → **Menu → Mods → Add from file**.
+- **Android:** pega este enlace en **Menu → Mods → Add URL**:
+  `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod`
+- Reinicia el juego para que se active. Se puede usar junto con el mod de Valeria.
+
 ### Instalación
 
 - **PC (Windows):** descarga `dist/vecina-valeria-es-1.3.0.anmod` y en el juego ve a **Menú → Mods → Agregar desde archivo**.
@@ -56,6 +66,13 @@ Valeria moved into the flat next door. She runs in the park in the afternoons, c
 
 Uses the game's grey silhouette as her picture (no custom art).
 
+### Spanish translation (`es/traduccion-espanol`)
+
+Translates **the whole original English game into Spanish**: dialogue, messages, scenes, storylines, menus, buttons, journal and status bar.
+
+- Made for game **version 1.4.2**. With other versions, new text would stay in English.
+- Install `dist/traduccion-espanol-1.4.2.anmod` the same way as the other mods (Add from file / Add URL), then restart the game.
+
 ### Installation
 
 - **PC (Windows):** download `dist/neighbor-valeria-en-1.3.0.anmod` and in the game go to **Menu → Mods → Add from file**.
@@ -72,6 +89,7 @@ Uses the game's grey silhouette as her picture (no custom art).
 
 ```
 es/vecina-valeria/      código del mod en español / Spanish source
+es/traduccion-espanol/  traducción completa al español / full Spanish translation
 en/neighbor-valeria/    English source
 dist/                   paquetes .anmod listos / ready-to-install packages
 ```

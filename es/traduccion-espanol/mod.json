@@ -1,0 +1,12 @@
+{
+  "id": "es.traduccion",
+  "name": "Traducción al español",
+  "version": "1.4.2",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Pone todo el juego en español (neutro/latino). Hecho para la versión 1.4.2.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 10
+}
