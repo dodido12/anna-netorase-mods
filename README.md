@@ -4,6 +4,20 @@
 
 [Español](#español) · [English](#english)
 
+## ⬇️ Descargas / Downloads
+
+| Mod | Español | English |
+|---|---|---|
+| **La vecina Valeria / Valeria the Neighbour** (1.3.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/vecina-valeria-es-1.3.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/neighbor-valeria-en-1.3.0.anmod) |
+| **Daniela, la amiga de Anna / Anna's Friend** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod) |
+| **Traducción completa al español / Full Spanish translation** (juego 1.4.2) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod) | — |
+
+**PC:** descarga el archivo → **Menu → Mods → Add from file**. · **Android:** mantén presionado el enlace, copia la dirección y pégala en **Menu → Mods → Add URL**. Reinicia el juego.
+
+**PC:** download the file → **Menu → Mods → Add from file**. · **Android:** long-press the link, copy the address and paste it in **Menu → Mods → Add URL**. Restart the game.
+
+---
+
 ---
 
 ## Español
@@ -11,6 +25,8 @@
 Mods hechos por **dodido12** para el juego *Anna Netorase* (versión 1.4.2 o superior).
 
 ### La vecina Valeria (`es/vecina-valeria`)
+
+⬇️ [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/vecina-valeria-es-1.3.0.anmod) · [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/neighbor-valeria-en-1.3.0.anmod)
 
 Valeria se mudó al piso de al lado. Sale a correr al parque por las tardes, conversa, coquetea un poco y escucha más de lo que debería a través de la pared.
 
@@ -27,6 +43,8 @@ Usa la silueta gris del juego como imagen (no trae arte propio).
 
 ### Daniela, la amiga de Anna (`es/daniela-amiga`)
 
+⬇️ [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod) · [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod)
+
 Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso: cenas, vino, verdad o reto… y una propuesta de Anna que lo cambia todo. Todo con el consentimiento de los tres.
 
 - Desde el día 4 Anna te escribe para presentártela. Luego aparece **"Invitar a Daniela"** con Anna, de tarde o al atardecer.
@@ -35,6 +53,8 @@ Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso: cenas, v
   `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod`
 
 ### Traducción al español (`es/traduccion-espanol`)
+
+⬇️ [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod)
 
 Pone **todo el juego original en inglés en español** (neutro/latino): diálogos, mensajes, escenas, historias, menús, botones, diario y la barra de arriba.
 
@@ -62,6 +82,8 @@ Mods made by **dodido12** for the game *Anna Netorase* (version 1.4.2 or later).
 
 ### Valeria the Neighbour (`en/neighbor-valeria`)
 
+⬇️ [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/neighbor-valeria-en-1.3.0.anmod) · [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/vecina-valeria-es-1.3.0.anmod)
+
 Valeria moved into the flat next door. She runs in the park in the afternoons, chats, flirts a little, and hears more than she should through the wall.
 
 - **New character:** Valeria, at the park in the afternoon and evening.
@@ -77,6 +99,8 @@ Uses the game's grey silhouette as her picture (no custom art).
 
 ### Daniela, Anna's Friend (`en/daniela-friend`)
 
+⬇️ [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod) · [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod)
+
 Daniela, Anna's best friend from work, starts coming over: dinners, wine, truth or dare… and a proposal from Anna that changes everything. All with the consent of all three.
 
 - From day 4 Anna texts you to introduce her. Then **"Invite Daniela"** appears with Anna in the afternoon or evening.
@@ -85,6 +109,8 @@ Daniela, Anna's best friend from work, starts coming over: dinners, wine, truth 
   `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod`
 
 ### Spanish translation (`es/traduccion-espanol`)
+
+⬇️ [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod)
 
 Translates **the whole original English game into Spanish**: dialogue, messages, scenes, storylines, menus, buttons, journal and status bar.
 
