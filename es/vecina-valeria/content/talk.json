@@ -17,10 +17,57 @@
     },
     {
       "if": {
-        "flag": "valeriaForbidden"
+        "flag": "valeriaBurned"
+      },
+      "dialog": "valeriaGoodbye",
+      "desc": "Valeria tiene cajas otra vez. Esta vez, para irse."
+    },
+    {
+      "if": {
+        "flag": "valeriaLoyal",
+        "notFlag": "valeriaMovedOn"
+      },
+      "dialog": "valeriaMovesOn",
+      "desc": "Valeria está radiante. Algo le pasó."
+    },
+    {
+      "if": {
+        "flag": "valeriaMovedOn"
+      },
+      "dialog": "valeriaFriendsNow",
+      "desc": "Valeria te saluda con la mano. Tranquila, contenta."
+    },
+    {
+      "if": {
+        "flag": [
+          "valeriaForbidden",
+          "valeriaNoSeen"
+        ],
+        "notFlag": [
+          "valeriaTemptDone",
+          "valeriaAllowed"
+        ]
+      },
+      "dialog": "valeriaTempt",
+      "desc": "Valeria te espera junto a la banca. No está estirando."
+    },
+    {
+      "if": {
+        "flag": "valeriaForbidden",
+        "notFlag": "valeriaAllowed"
       },
       "dialog": "valeriaAfterNo",
       "desc": "Valeria te saluda desde lejos. Ya no se acerca tanto."
+    },
+    {
+      "if": {
+        "flag": [
+          "valeriaAllowed",
+          "valeriaDinnerDone"
+        ]
+      },
+      "dialog": "valeriaAfterDinner",
+      "desc": "Valeria se ríe de algo en su teléfono. Probablemente de {anna}."
     },
     {
       "if": {

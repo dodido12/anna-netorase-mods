@@ -41,5 +41,54 @@
       "slot": "evening"
     },
     "dialog": "valeriaAgain"
+  },
+  "valeriaShortcut": {
+    "name": "Go straight to Valeria",
+    "desc": "Shortcut: no running or chatting first. Takes you straight to her flat.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "valeria",
+      "notFlag": [
+        "annaCaughtValeria",
+        "valeriaWall"
+      ]
+    },
+    "dialog": "valeriaShortcut"
+  },
+  "valeriaDinner": {
+    "name": "Invite Valeria to dinner",
+    "desc": "Let them really meet. The three of you at the same table.",
+    "cost": 2,
+    "energy": 5,
+    "available": {
+      "with": "anna",
+      "flag": [
+        "valeriaAllowed",
+        "valeriaNight2"
+      ],
+      "notFlag": "valeriaDinnerDone",
+      "slot": [
+        "afternoon",
+        "evening"
+      ]
+    },
+    "dialog": "valeriaDinner"
+  },
+  "valeriaSleepover": {
+    "name": "Movie night with Valeria",
+    "desc": "Valeria wants to stay and watch a movie. {anna} already said yes.",
+    "cost": 2,
+    "energy": 5,
+    "available": {
+      "with": "anna",
+      "flag": [
+        "valeriaDinnerDone",
+        "valeriaNight3"
+      ],
+      "notFlag": "valeriaSleepoverDone",
+      "slot": "evening"
+    },
+    "dialog": "valeriaSleepover"
   }
 }

@@ -2,6 +2,11 @@
   "valeria": [
     "valeriaRun",
     "valeriaHome",
-    "valeriaAgain"
+    "valeriaAgain",
+    "valeriaShortcut"
+  ],
+  "anna": [
+    "valeriaDinner",
+    "valeriaSleepover"
   ]
 }

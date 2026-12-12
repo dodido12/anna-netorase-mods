@@ -3,12 +3,26 @@
     "thread": "valeria",
     "script": [
       "Hola, vecino. Soy Valeria. Guárdame con un nombre decente, no como \"la del lado\". 😏",
-      { "text": "Hoy corrí sola y fue aburridísimo. Te echo la culpa.", "pause": 1500 },
-      { "choose": [
-        ["Mañana te acompaño.", "Trato hecho. Y no llegues tarde, que te dejo atrás. 🏃‍♀️"],
-        ["Ya te guardé como \"la del lado\".", "Muy chistoso. Te voy a hacer correr el doble. 😤"]
-      ]},
-      { "text": "Por cierto: anoche se oía tu tele hasta mi cama. Bájale un poco. O no. 😇", "pause": 2000 }
+      {
+        "text": "Hoy corrí sola y fue aburridísimo. Te echo la culpa.",
+        "pause": 1500
+      },
+      {
+        "choose": [
+          [
+            "Mañana te acompaño.",
+            "Trato hecho. Y no llegues tarde, que te dejo atrás. 🏃‍♀️"
+          ],
+          [
+            "Ya te guardé como \"la del lado\".",
+            "Muy chistoso. Te voy a hacer correr el doble. 😤"
+          ]
+        ]
+      },
+      {
+        "text": "Por cierto: anoche se oía tu tele hasta mi cama. Bájale un poco. O no. 😇",
+        "pause": 2000
+      }
     ]
   }
 }

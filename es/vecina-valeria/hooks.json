@@ -3,7 +3,38 @@
     "op": "prependTalk",
     "character": "anna",
     "rules": [
-      { "if": { "flag": "annaCaughtValeria", "notFlag": "annaValeriaTalk" }, "dialog": "annaAboutValeria", "desc": "{anna} te está esperando. No se ve contenta." }
+      {
+        "if": {
+          "flag": "annaCaughtValeria",
+          "notFlag": "annaValeriaTalk"
+        },
+        "dialog": "annaAboutValeria",
+        "desc": "{anna} te está esperando. No se ve contenta."
+      },
+      {
+        "if": {
+          "flag": "valeriaSecret",
+          "notFlag": "annaSecretTalk"
+        },
+        "dialog": "annaSecretFound",
+        "desc": "{anna} tiene los brazos cruzados. Te estaba esperando."
+      },
+      {
+        "if": {
+          "flag": "valeriaLoyal",
+          "notFlag": "annaLoyalTalk"
+        },
+        "dialog": "annaLoyal",
+        "desc": "{anna} te mira distinto hoy. Más suave."
+      },
+      {
+        "if": {
+          "flag": "valeriaSleepoverDone",
+          "notFlag": "annaAfterSleepoverTalk"
+        },
+        "dialog": "annaAfterSleepover",
+        "desc": "{anna} está tomando café con una sonrisa que no le habías visto."
+      }
     ]
   }
 ]

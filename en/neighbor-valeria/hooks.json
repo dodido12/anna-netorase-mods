@@ -10,6 +10,30 @@
         },
         "dialog": "annaAboutValeria",
         "desc": "{anna} is waiting for you. She doesn't look happy."
+      },
+      {
+        "if": {
+          "flag": "valeriaSecret",
+          "notFlag": "annaSecretTalk"
+        },
+        "dialog": "annaSecretFound",
+        "desc": "{anna} has her arms crossed. She was waiting for you."
+      },
+      {
+        "if": {
+          "flag": "valeriaLoyal",
+          "notFlag": "annaLoyalTalk"
+        },
+        "dialog": "annaLoyal",
+        "desc": "{anna} looks at you differently today. Softer."
+      },
+      {
+        "if": {
+          "flag": "valeriaSleepoverDone",
+          "notFlag": "annaAfterSleepoverTalk"
+        },
+        "dialog": "annaAfterSleepover",
+        "desc": "{anna} is drinking coffee with a smile you've never seen before."
       }
     ]
   }

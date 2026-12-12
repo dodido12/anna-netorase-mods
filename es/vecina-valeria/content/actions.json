@@ -41,5 +41,54 @@
       "slot": "evening"
     },
     "dialog": "valeriaAgain"
+  },
+  "valeriaShortcut": {
+    "name": "Ir directo con Valeria",
+    "desc": "Atajo: sin correr ni conversar antes. Te lleva directo a su piso.",
+    "cost": 2,
+    "energy": 10,
+    "available": {
+      "with": "valeria",
+      "notFlag": [
+        "annaCaughtValeria",
+        "valeriaWall"
+      ]
+    },
+    "dialog": "valeriaShortcut"
+  },
+  "valeriaDinner": {
+    "name": "Invitar a Valeria a cenar",
+    "desc": "Que se conozcan de verdad. Los tres en la misma mesa.",
+    "cost": 2,
+    "energy": 5,
+    "available": {
+      "with": "anna",
+      "flag": [
+        "valeriaAllowed",
+        "valeriaNight2"
+      ],
+      "notFlag": "valeriaDinnerDone",
+      "slot": [
+        "afternoon",
+        "evening"
+      ]
+    },
+    "dialog": "valeriaDinner"
+  },
+  "valeriaSleepover": {
+    "name": "Noche de película con Valeria",
+    "desc": "Valeria quiere quedarse a ver una película. {anna} ya dijo que sí.",
+    "cost": 2,
+    "energy": 5,
+    "available": {
+      "with": "anna",
+      "flag": [
+        "valeriaDinnerDone",
+        "valeriaNight3"
+      ],
+      "notFlag": "valeriaSleepoverDone",
+      "slot": "evening"
+    },
+    "dialog": "valeriaSleepover"
   }
 }
