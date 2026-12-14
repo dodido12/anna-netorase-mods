@@ -13,7 +13,7 @@
 | **Anna ovulando todos los días / Anna Ovulating Every Day** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulando-siempre-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulating-every-day-en-1.0.0.anmod) |
 | **Protector de mods / Mod Guard** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod) |
 | **Depurador de mods / Mod Debugger** (1.0.0) · para desarrolladores / for modders | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/depurador-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-debugger-en-1.0.0.anmod) |
-| **Traducción completa al español / Full Spanish translation** (juego 1.4.2) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod) | — |
+| **Traducción completa al español / Full Spanish translation** (juego 1.4.3) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.3.anmod) | — |
 
 **PC:** descarga el archivo → **Menu → Mods → Add from file**. · **Android:** mantén presionado el enlace, copia la dirección y pégala en **Menu → Mods → Add URL**. Reinicia el juego.
 
@@ -85,14 +85,14 @@ Para quien hace mods. Guarda un log de todo lo que falla y te dice **qué mod, q
 
 ### Traducción al español (`es/traduccion-espanol`)
 
-⬇️ [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod)
+⬇️ [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.3.anmod)
 
 Pone **todo el juego original en inglés en español** (neutro/latino): diálogos, mensajes, escenas, historias, menús, botones, diario y la barra de arriba.
 
-- Hecho para la **versión 1.4.2** del juego. Con otras versiones, los textos nuevos saldrían en inglés.
-- **PC:** descarga `dist/traduccion-espanol-1.4.2.anmod` → **Menu → Mods → Add from file**.
+- Hecho para la **versión 1.4.3** del juego (también funciona en la 1.4.2). Si tenías la versión anterior del mod, quítala antes de instalar esta.
+- **PC:** descarga `dist/traduccion-espanol-1.4.3.anmod` → **Menu → Mods → Add from file**.
 - **Android:** pega este enlace en **Menu → Mods → Add URL**:
-  `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod`
+  `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.3.anmod`
 - Reinicia el juego para que se active. Se puede usar junto con el mod de Valeria.
 
 ### Instalación
@@ -169,12 +169,12 @@ For people who make mods. It keeps a log of everything that fails and tells you 
 
 ### Spanish translation (`es/traduccion-espanol`)
 
-⬇️ [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod)
+⬇️ [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.3.anmod)
 
 Translates **the whole original English game into Spanish**: dialogue, messages, scenes, storylines, menus, buttons, journal and status bar.
 
-- Made for game **version 1.4.2**. With other versions, new text would stay in English.
-- Install `dist/traduccion-espanol-1.4.2.anmod` the same way as the other mods (Add from file / Add URL), then restart the game.
+- Made for game **version 1.4.3** (also works on 1.4.2). If you had the previous version of the mod, remove it before installing this one.
+- Install `dist/traduccion-espanol-1.4.3.anmod` the same way as the other mods (Add from file / Add URL), then restart the game.
 
 ### Installation
 

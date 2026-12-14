@@ -51,13 +51,20 @@ function fixNode(n) {
   }
 }
 let obs = null;
-export function activate(api) {
+export async function activate(api) {
   const seen = new WeakSet();
   for (const kind of api.content.kinds()) {
     for (const id of (IDS[kind] || [])) {
       const def = api.content.get(kind, id);
       if (def && typeof def === 'object') walk(def, seen);
     }
+  }
+  // Textos que no están en los registros del juego (inicio, finales, arriendo, inicios de prueba).
+  for (const f of ['data/starts.js', 'data/gameover.js', 'data/bills.js', 'data/teststarts.js']) {
+    try {
+      const m = await import(new URL('js/' + f, document.baseURI).href);
+      for (const k of Object.keys(m)) { const v = m[k]; if (v && typeof v === 'object') walk(v, seen); }
+    } catch {}
   }
   try { document.documentElement.lang = 'es'; } catch {}
   const start = () => {
