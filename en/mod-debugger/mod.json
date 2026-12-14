@@ -1,0 +1,12 @@
+{
+  "id": "debugger.mods",
+  "name": "Mod Debugger",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "For mod developers. Keeps a log of everything that fails: which mod, which file, which line and which part of the content. Checks dialogs, conditions, references and images of every installed mod. A 🐞 button on screen lets you view, copy or download the log.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 0
+}

@@ -11,6 +11,7 @@
 | **La vecina Valeria / Valeria the Neighbour** (1.3.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/vecina-valeria-es-1.3.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/neighbor-valeria-en-1.3.0.anmod) |
 | **Daniela, la amiga de Anna / Anna's Friend** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod) |
 | **Protector de mods / Mod Guard** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod) |
+| **Depurador de mods / Mod Debugger** (1.0.0) · para desarrolladores / for modders | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/depurador-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-debugger-en-1.0.0.anmod) |
 | **Traducción completa al español / Full Spanish translation** (juego 1.4.2) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod) | — |
 
 **PC:** descarga el archivo → **Menu → Mods → Add from file**. · **Android:** mantén presionado el enlace, copia la dirección y pégala en **Menu → Mods → Add URL**. Reinicia el juego.
@@ -60,6 +61,20 @@ Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso: cenas, v
 Si un mod falla al abrir el juego y lo deja pegado, el Protector descubre cuál fue, lo desactiva y reinicia el juego sin él. También muestra los errores en un aviso rojo en pantalla (se oculta al tocarlo), para poder mandar una captura. El mod desactivado se puede volver a activar en **Menú → Mods**.
 
 Instálalo antes que los demás mods. Funciona con cualquier mod que tenga código (`mod.js`).
+
+### Depurador de mods (`es/depurador-mods`) — para desarrolladores
+
+⬇️ [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/depurador-mods-es-1.0.0.anmod) · [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-debugger-en-1.0.0.anmod)
+
+Para quien hace mods. Guarda un log de todo lo que falla y te dice **qué mod, qué archivo, qué línea y qué parte** tiene el problema. Toca el botón 🐞 (abajo a la izquierda, con el número de errores) para ver el log, copiarlo, descargarlo como `.txt` o limpiarlo.
+
+- Errores del `mod.js` con línea, columna y el código alrededor de la línea que falla.
+- Diálogos y chats que no compilan, condiciones mal escritas (`flagg` en vez de `flag`).
+- Diálogos, escenas, acciones o personajes que se usan pero no existen.
+- Imágenes `assets/...` que faltan en el paquete y archivos de `content/` que el juego ignora.
+- Mods que el juego no pudo cargar (JSON mal escrito) y los `console.error` / `console.warn`.
+- El log se guarda entre reinicios, así que los errores que tumban el juego al abrir no se pierden.
+- Desde tu mod puedes escribir en el log: `window.depurador.anotar('mensaje', 'mi.mod')`.
 
 ### Traducción al español (`es/traduccion-espanol`)
 
@@ -125,6 +140,20 @@ If a mod breaks the game on startup and leaves it stuck, Mod Guard finds which o
 
 Install it before your other mods. It works with any mod that has code (`mod.js`).
 
+### Mod Debugger (`en/mod-debugger`) — for modders
+
+⬇️ [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-debugger-en-1.0.0.anmod) · [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/depurador-mods-es-1.0.0.anmod)
+
+For people who make mods. It keeps a log of everything that fails and tells you **which mod, which file, which line and which part** has the problem. Tap the 🐞 button (bottom left, with the error count) to view the log, copy it, download it as `.txt` or clear it.
+
+- `mod.js` errors with line, column and the code around the failing line.
+- Dialogs and chats that don't compile, misspelled conditions (`flagg` instead of `flag`).
+- Dialogs, cutscenes, actions or characters that are used but don't exist.
+- `assets/...` images missing from the package and `content/` files the game ignores.
+- Mods the game couldn't load (broken JSON) plus `console.error` / `console.warn`.
+- The log survives restarts, so errors that crash the game at startup aren't lost.
+- Write to the log from your own mod: `window.modDebugger.anotar('message', 'my.mod')`.
+
 ### Spanish translation (`es/traduccion-espanol`)
 
 ⬇️ [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod)
@@ -155,6 +184,8 @@ es/daniela-amiga/       Daniela (español)
 en/daniela-friend/      Daniela (English)
 es/protector-mods/      Protector de mods (español)
 en/mod-guard/           Mod Guard (English)
+es/depurador-mods/      Depurador de mods (español)
+en/mod-debugger/        Mod Debugger (English)
 en/neighbor-valeria/    English source
 dist/                   paquetes .anmod listos / ready-to-install packages
 ```

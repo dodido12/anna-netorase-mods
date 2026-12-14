@@ -1,0 +1,12 @@
+{
+  "id": "depurador.mods",
+  "name": "Depurador de mods",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Para desarrolladores. Guarda un log de todo lo que falla: qué mod, qué archivo, qué línea y qué parte del contenido. Revisa diálogos, condiciones, referencias e imágenes de cada mod instalado. Botón 🐞 en pantalla para ver, copiar o descargar el log.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 0
+}
