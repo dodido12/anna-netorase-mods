@@ -10,6 +10,7 @@
 |---|---|---|
 | **La vecina Valeria / Valeria the Neighbour** (1.3.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/vecina-valeria-es-1.3.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/neighbor-valeria-en-1.3.0.anmod) |
 | **Daniela, la amiga de Anna / Anna's Friend** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod) |
+| **Anna ovulando todos los días / Anna Ovulating Every Day** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulando-siempre-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulating-every-day-en-1.0.0.anmod) |
 | **Protector de mods / Mod Guard** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod) |
 | **Depurador de mods / Mod Debugger** (1.0.0) · para desarrolladores / for modders | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/depurador-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-debugger-en-1.0.0.anmod) |
 | **Traducción completa al español / Full Spanish translation** (juego 1.4.2) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod) | — |
@@ -53,6 +54,12 @@ Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso: cenas, v
 - Verdad o reto, la propuesta de Anna y **"La noche de Daniela"** (puedes cancelar hasta el último momento; Anna elige quedarse en el estudio o irse donde Mara).
 - **PC:** `dist/daniela-amiga-es-1.0.0.anmod` · **Android (URL):**
   `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod`
+
+### Anna ovulando todos los días (`es/anna-ovulando-siempre`)
+
+⬇️ [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulando-siempre-es-1.0.0.anmod) · [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulating-every-day-en-1.0.0.anmod)
+
+Los 7 días del ciclo de Anna son días fértiles: la app del ciclo marca todos los días como ovulación y todo lo que depende del día fértil (diálogos, probabilidad de embarazo) pasa cualquier día. Empieza cuando Anna instala la app del ciclo en la historia. Si apagas el mod, el ciclo vuelve a ser normal. No cambia archivos del juego.
 
 ### Protector de mods (`es/protector-mods`)
 
@@ -132,6 +139,12 @@ Daniela, Anna's best friend from work, starts coming over: dinners, wine, truth 
 - **PC:** `dist/daniela-friend-en-1.0.0.anmod` · **Android (URL):**
   `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod`
 
+### Anna Ovulating Every Day (`en/anna-ovulating-every-day`)
+
+⬇️ [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulating-every-day-en-1.0.0.anmod) · [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/anna-ovulando-siempre-es-1.0.0.anmod)
+
+All 7 days of Anna's cycle are fertile: the cycle app marks every day as ovulation, and everything tied to fertile days (dialogue, pregnancy chance) can happen any day. It starts once Anna installs the cycle app in the story. Disable the mod and the cycle goes back to normal. No game files are changed.
+
 ### Mod Guard (`en/mod-guard`)
 
 ⬇️ [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod) · [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod)
@@ -182,6 +195,8 @@ es/vecina-valeria/      código del mod en español / Spanish source
 es/traduccion-espanol/  traducción completa al español / full Spanish translation
 es/daniela-amiga/       Daniela (español)
 en/daniela-friend/      Daniela (English)
+es/anna-ovulando-siempre/    Anna ovulando todos los días (español)
+en/anna-ovulating-every-day/ Anna Ovulating Every Day (English)
 es/protector-mods/      Protector de mods (español)
 en/mod-guard/           Mod Guard (English)
 es/depurador-mods/      Depurador de mods (español)

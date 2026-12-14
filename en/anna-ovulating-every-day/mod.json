@@ -1,0 +1,12 @@
+{
+  "id": "anna.ovula.siempre",
+  "name": "Anna Ovulating Every Day",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "All 7 days of Anna's cycle are fertile days. The cycle app shows every day as ovulation. Starts once Anna installs the cycle app in the story. Disable the mod and the cycle goes back to normal.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 0
+}

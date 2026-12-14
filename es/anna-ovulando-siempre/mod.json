@@ -1,0 +1,12 @@
+{
+  "id": "anna.ovula.siempre",
+  "name": "Anna ovulando todos los días",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Los 7 días del ciclo de Anna son días fértiles. La app del ciclo muestra todos los días como ovulación. Se activa cuando Anna instala la app del ciclo en la historia. Al desactivar el mod, el ciclo vuelve a ser normal.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 0
+}
