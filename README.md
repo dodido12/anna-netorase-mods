@@ -10,6 +10,7 @@
 |---|---|---|
 | **La vecina Valeria / Valeria the Neighbour** (1.3.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/vecina-valeria-es-1.3.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/neighbor-valeria-en-1.3.0.anmod) |
 | **Daniela, la amiga de Anna / Anna's Friend** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod) |
+| **Protector de mods / Mod Guard** (1.0.0) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod) | [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod) |
 | **Traducción completa al español / Full Spanish translation** (juego 1.4.2) | [Descargar](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod) | — |
 
 **PC:** descarga el archivo → **Menu → Mods → Add from file**. · **Android:** mantén presionado el enlace, copia la dirección y pégala en **Menu → Mods → Add URL**. Reinicia el juego.
@@ -51,6 +52,14 @@ Daniela, la mejor amiga de Anna en el trabajo, empieza a venir al piso: cenas, v
 - Verdad o reto, la propuesta de Anna y **"La noche de Daniela"** (puedes cancelar hasta el último momento; Anna elige quedarse en el estudio o irse donde Mara).
 - **PC:** `dist/daniela-amiga-es-1.0.0.anmod` · **Android (URL):**
   `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-amiga-es-1.0.0.anmod`
+
+### Protector de mods (`es/protector-mods`)
+
+⬇️ [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod) · [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod)
+
+Si un mod falla al abrir el juego y lo deja pegado, el Protector descubre cuál fue, lo desactiva y reinicia el juego sin él. También muestra los errores en un aviso rojo en pantalla (se oculta al tocarlo), para poder mandar una captura. El mod desactivado se puede volver a activar en **Menú → Mods**.
+
+Instálalo antes que los demás mods. Funciona con cualquier mod que tenga código (`mod.js`).
 
 ### Traducción al español (`es/traduccion-espanol`)
 
@@ -108,6 +117,14 @@ Daniela, Anna's best friend from work, starts coming over: dinners, wine, truth 
 - **PC:** `dist/daniela-friend-en-1.0.0.anmod` · **Android (URL):**
   `https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/daniela-friend-en-1.0.0.anmod`
 
+### Mod Guard (`en/mod-guard`)
+
+⬇️ [Download in English](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/mod-guard-en-1.0.0.anmod) · [Descargar en español](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/protector-mods-es-1.0.0.anmod)
+
+If a mod breaks the game on startup and leaves it stuck, Mod Guard finds which one it was, disables it and restarts the game without it. It also shows errors in a red box on screen (tap to hide), so you can send a screenshot. The disabled mod can be turned back on in **Menu → Mods**.
+
+Install it before your other mods. It works with any mod that has code (`mod.js`).
+
 ### Spanish translation (`es/traduccion-espanol`)
 
 ⬇️ [Download](https://raw.githubusercontent.com/dodido12/anna-netorase-mods/main/dist/traduccion-espanol-1.4.2.anmod)
@@ -136,6 +153,8 @@ es/vecina-valeria/      código del mod en español / Spanish source
 es/traduccion-espanol/  traducción completa al español / full Spanish translation
 es/daniela-amiga/       Daniela (español)
 en/daniela-friend/      Daniela (English)
+es/protector-mods/      Protector de mods (español)
+en/mod-guard/           Mod Guard (English)
 en/neighbor-valeria/    English source
 dist/                   paquetes .anmod listos / ready-to-install packages
 ```

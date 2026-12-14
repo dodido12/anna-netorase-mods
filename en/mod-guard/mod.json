@@ -1,0 +1,12 @@
+{
+  "id": "guard.mods",
+  "name": "Mod Guard",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "If a mod breaks the game on startup and leaves it stuck, it disables that mod and restarts without it. It also shows errors in a red box on screen, so you can send a screenshot.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 1
+}

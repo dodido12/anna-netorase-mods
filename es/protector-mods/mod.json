@@ -1,0 +1,12 @@
+{
+  "id": "protector.mods",
+  "name": "Protector de mods",
+  "version": "1.0.0",
+  "model": 1,
+  "gameVersion": ">=1.4.2",
+  "author": "dodido12",
+  "description": "Si un mod falla al abrir el juego y lo deja pegado, lo desactiva solo y reinicia sin él. También muestra los errores en un aviso rojo en pantalla, para poder mandar una captura.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 1
+}
